@@ -1,5 +1,5 @@
 import Head from 'next/head';
-import { statusSummary } from '../../utils/tiktokStatus';
+import { statusSummary } from '../utils/tiktokStatus';
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const socialImage = 'https://didtiktokgetbanned.com/tiktok-status-card.png';

@@ -1,6 +1,6 @@
 'use client';
 
-import { courtChallengeUpdate, sources } from '../../utils/tiktokStatus';
+import { courtChallengeUpdate, sources } from '../utils/tiktokStatus';
 
 interface TimelineEvent {
   date: string;
