@@ -8,7 +8,7 @@ export default function SupportPage() {
       <SEOHead
         title="Support Did TikTok Get Banned?"
         description="Support independent coverage of TikTok’s availability in the United States."
-        url="https://didtiktokgetbanned.com/support"
+        url="https://www.didtiktokgetbanned.com/support"
       />
 
       <main className="min-h-screen bg-white text-black p-6 max-w-2xl mx-auto text-center space-y-6">

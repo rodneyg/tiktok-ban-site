@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: 'https://didtiktokgetbanned.com',
+  siteUrl: 'https://www.didtiktokgetbanned.com',
   generateRobotsTxt: true,
   exclude: ['/api/*'],
 };

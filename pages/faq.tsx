@@ -45,7 +45,7 @@ export default function FAQPage() {
       <SEOHead
         title="TikTok U.S. Ban FAQ | Did TikTok Get Banned?"
         description="Answers about TikTok’s U.S. availability, the January 2025 outage and the January 2026 deal."
-        url="https://didtiktokgetbanned.com/faq"
+        url="https://www.didtiktokgetbanned.com/faq"
         structuredData={faqStructuredData}
       />
 

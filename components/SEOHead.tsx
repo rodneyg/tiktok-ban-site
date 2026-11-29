@@ -2,7 +2,7 @@ import Head from 'next/head';
 import { statusSummary } from '../utils/tiktokStatus';
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const socialImage = 'https://didtiktokgetbanned.com/tiktok-status-card.png';
+const socialImage = 'https://www.didtiktokgetbanned.com/tiktok-status-card.png';
 
 interface SEOHeadProps {
   title?: string;
@@ -15,7 +15,7 @@ interface SEOHeadProps {
 export default function SEOHead({
   title = 'Did TikTok Get Banned? Current U.S. Status',
   description = statusSummary,
-  url = 'https://didtiktokgetbanned.com',
+  url = 'https://www.didtiktokgetbanned.com',
   keywords = 'did tiktok get banned, is tiktok banned, tiktok ban, tiktok ban deadline, tiktok ban status, tiktok ban news, when is tiktok getting banned',
   structuredData
 }: SEOHeadProps) {
