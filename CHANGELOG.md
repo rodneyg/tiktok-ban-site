@@ -2,6 +2,15 @@
 
 Dates reflect when each change merged, in UTC.
 
+## 2026-11-29
+
+- Removed internal component pages from public routes and the sitemap. [#32](https://github.com/rodneyg/tiktok-ban-site/pull/32)
+- Set the www host as the canonical address used in page metadata and sitemaps. [#33](https://github.com/rodneyg/tiktok-ban-site/pull/33)
+
+## 2026-11-27
+
+- The countdown API now rejects unsupported methods with HTTP 405. [#31](https://github.com/rodneyg/tiktok-ban-site/pull/31)
+
 ## 2026-11-26
 
 - Updated the status pages and countdown API with the November 26 verification date. [#28](https://github.com/rodneyg/tiktok-ban-site/pull/28)
