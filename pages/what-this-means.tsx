@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import SEOHead from './components/SEOHead';
+import SEOHead from '../components/SEOHead';
 import { dealSummary, deadlineStatus, sources, statusSummary } from '../utils/tiktokStatus';
 
 export default function WhatThisMeansPage() {

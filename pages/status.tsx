@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import SEOHead from './components/SEOHead';
+import SEOHead from '../components/SEOHead';
 import { courtChallengeUpdate, deadlineStatus, dealSummary, sources, statusHeadline, statusSummary, verifiedOn, verifiedOnLabel } from '../utils/tiktokStatus';
 
 export default function StatusPage() {

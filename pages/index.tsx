@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import SEOHead from './components/SEOHead';
-import ShareBlock from './components/ShareBlock';
+import SEOHead from '../components/SEOHead';
+import ShareBlock from '../components/ShareBlock';
 import { deadlineStatus, dealSummary, sources, statusHeadline, statusSummary, verifiedOn, verifiedOnLabel } from '../utils/tiktokStatus';
 
 const structuredData = {

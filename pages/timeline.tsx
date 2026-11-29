@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
-import SEOHead from './components/SEOHead';
-import NewsTimeline from './components/NewsTimeline';
+import SEOHead from '../components/SEOHead';
+import NewsTimeline from '../components/NewsTimeline';
 import { deadlineStatus, statusHeadline, verifiedOn } from '../utils/tiktokStatus';
 
 const timelineDescription = 'Key events in the U.S. TikTok ban case, including the January 2025 outage, the U.S. joint venture, and the court challenge to the deal.';

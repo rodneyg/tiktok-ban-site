@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import SEOHead from './components/SEOHead';
+import SEOHead from '../components/SEOHead';
 
 export default function SupportPage() {
   return (
