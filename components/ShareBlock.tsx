@@ -1,5 +1,5 @@
 'use client';
-import { statusSummary } from '../../utils/tiktokStatus';
+import { statusSummary } from '../utils/tiktokStatus';
 
 const url = 'https://www.didtiktokgetbanned.com/';
 const message = encodeURIComponent(`${statusSummary} ${url}`);
