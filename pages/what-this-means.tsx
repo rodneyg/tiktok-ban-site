@@ -8,7 +8,7 @@ export default function WhatThisMeansPage() {
       <SEOHead
         title="What the TikTok deal means for U.S. users"
         description={statusSummary}
-        url="https://didtiktokgetbanned.com/what-this-means"
+        url="https://www.didtiktokgetbanned.com/what-this-means"
       />
 
       <main className="min-h-screen bg-white text-black p-6 max-w-2xl mx-auto space-y-6">

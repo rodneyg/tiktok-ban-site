@@ -8,7 +8,7 @@ export default function StatusPage() {
       <SEOHead
         title="TikTok U.S. Status | Did TikTok Get Banned?"
         description={statusSummary}
-        url="https://didtiktokgetbanned.com/status"
+        url="https://www.didtiktokgetbanned.com/status"
       />
 
       <main className="min-h-screen bg-white text-black p-6 max-w-2xl mx-auto space-y-6">

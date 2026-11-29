@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://didtiktokgetbanned.com
+Host: https://www.didtiktokgetbanned.com
 
 # Sitemaps
-Sitemap: https://didtiktokgetbanned.com/sitemap.xml
+Sitemap: https://www.didtiktokgetbanned.com/sitemap.xml

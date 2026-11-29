@@ -7,7 +7,7 @@ const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'Did TikTok Get Banned?',
-  url: 'https://didtiktokgetbanned.com',
+  url: 'https://www.didtiktokgetbanned.com',
   description: statusSummary,
 };
 

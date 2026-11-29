@@ -24,7 +24,7 @@ export default function TimelinePage() {
     "dateModified": verifiedOn,
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://didtiktokgetbanned.com/timeline"
+      "@id": "https://www.didtiktokgetbanned.com/timeline"
     }
   };
 
@@ -33,7 +33,7 @@ export default function TimelinePage() {
       <SEOHead
         title="U.S. TikTok Ban Timeline"
         description={timelineDescription}
-        url="https://didtiktokgetbanned.com/timeline"
+        url="https://www.didtiktokgetbanned.com/timeline"
         keywords="tiktok ban timeline, tiktok ban history, tiktok ban events, tiktok deadline history, bytedance deadline, tiktok ban extensions"
         structuredData={timelineStructuredData}
       />
