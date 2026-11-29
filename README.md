@@ -30,7 +30,7 @@ npm run dev
 
 Run `npm run lint` and `npm run build` separately to check changes. After the build, run `node --test` to check the countdown API.
 
-The shared status summary, verification date, and source URLs live in [`utils/tiktokStatus.ts`](utils/tiktokStatus.ts). The status page and timeline add their own explanations in [`pages/status.tsx`](pages/status.tsx) and [`pages/components/NewsTimeline.tsx`](pages/components/NewsTimeline.tsx).
+The shared status summary, verification date, and source URLs live in [`utils/tiktokStatus.ts`](utils/tiktokStatus.ts). The status page and timeline add their own explanations in [`pages/status.tsx`](pages/status.tsx) and [`components/NewsTimeline.tsx`](components/NewsTimeline.tsx).
 
 See the [changelog](CHANGELOG.md) for site updates.
 
