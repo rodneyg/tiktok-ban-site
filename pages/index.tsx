@@ -25,14 +25,14 @@ export default function Home() {
             <p className="text-sm text-gray-600">Last verified <time dateTime={verifiedOn}>{verifiedOnLabel}</time></p>
           </header>
 
+          <section aria-label="Share this information">
+            <ShareBlock />
+          </section>
+
           <section aria-label="Why TikTok is available" className="border border-green-200 bg-green-50 p-5 rounded-xl text-center">
             <h2 className="text-xl font-semibold mb-2">What changed</h2>
             <p>{dealSummary}</p>
             <p className="mt-2"><a href={sources.deal} className="text-blue-700 underline">Read the Associated Press coverage</a></p>
-          </section>
-
-          <section aria-label="Share this information">
-            <ShareBlock />
           </section>
 
           <nav className="flex flex-wrap justify-center gap-4 text-center" aria-label="Main navigation">
