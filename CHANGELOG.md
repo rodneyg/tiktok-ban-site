@@ -4,6 +4,7 @@ Dates reflect when each change merged, in UTC.
 
 ## 2026-11-29
 
+- Corrected the README link to the timeline component so it points to its current file location. [#35](https://github.com/rodneyg/tiktok-ban-site/pull/35)
 - Removed internal component pages from public routes and the sitemap. [#32](https://github.com/rodneyg/tiktok-ban-site/pull/32)
 - Set the www host as the canonical address used in page metadata and sitemaps. [#33](https://github.com/rodneyg/tiktok-ban-site/pull/33)
 
