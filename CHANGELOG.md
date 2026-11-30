@@ -2,6 +2,10 @@
 
 Dates reflect when each change merged, in UTC.
 
+## 2026-11-30
+
+- Moved the share controls ahead of the source link in keyboard navigation, so visitors can reach the share actions first. [#37](https://github.com/rodneyg/tiktok-ban-site/pull/37)
+
 ## 2026-11-29
 
 - Corrected the README link to the timeline component so it points to its current file location. [#35](https://github.com/rodneyg/tiktok-ban-site/pull/35)
