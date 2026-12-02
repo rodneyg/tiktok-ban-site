@@ -4,8 +4,6 @@ Dates reflect when each change merged, in UTC.
 
 ## 2026-11-30
 
-- Updated Next.js and vulnerable lockfile dependencies to address security advisories. [#15](https://github.com/rodneyg/tiktok-ban-site/pull/15)
-
 - Moved the share controls ahead of the source link in keyboard navigation, so visitors can reach the share actions first. [#37](https://github.com/rodneyg/tiktok-ban-site/pull/37)
 
 ## 2026-11-29
@@ -34,6 +32,7 @@ Dates reflect when each change merged, in UTC.
 
 ## 2026-11-20
 
+- Updated Next.js and vulnerable lockfile dependencies to address security advisories. [#15](https://github.com/rodneyg/tiktok-ban-site/pull/15)
 - Replaced the ban countdown with the current U.S. availability status and an explanation of the January 2026 joint venture. The countdown API now reports an inactive deadline with null countdown values. [#17](https://github.com/rodneyg/tiktok-ban-site/pull/17)
 
 ## 2025-09-17
