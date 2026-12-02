@@ -54,6 +54,8 @@ See the [changelog](CHANGELOG.md) for site updates.
 
 `lastUpdated` records the most recent status verification date and can change after this example.
 
+The endpoint accepts only `GET`. Any other method gets HTTP 405 with an `Allow: GET` header and the body `{"error": "Method not allowed"}`.
+
 ## About
 
 Built by [@rodneyg](https://github.com/rodneyg). The site is independent of TikTok, ByteDance, and any government entity.
