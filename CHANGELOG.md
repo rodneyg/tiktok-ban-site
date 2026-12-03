@@ -2,6 +2,10 @@
 
 Dates reflect when each change merged, in UTC.
 
+## 2025-05-27
+
+- Added privacy-focused Vercel Web Analytics, enabled only in production. [#4](https://github.com/rodneyg/tiktok-ban-site/pull/4)
+
 ## 2026-11-30
 
 - Moved the share controls ahead of the source link in keyboard navigation, so visitors can reach the share actions first. [#37](https://github.com/rodneyg/tiktok-ban-site/pull/37)
