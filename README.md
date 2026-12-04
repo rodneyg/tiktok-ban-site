@@ -47,7 +47,7 @@ See the [changelog](CHANGELOG.md) for site updates.
     "percentage": null,
     "description": "There is no announced nationwide ban deadline."
   },
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-12-04",
   "nextDeadline": null
 }
 ```
