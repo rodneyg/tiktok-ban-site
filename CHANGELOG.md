@@ -4,6 +4,8 @@ Dates reflect when each change merged, in UTC.
 
 ## 2026-12-04
 
+- Refreshed the status verification date after checking the live product and current evidence.
+
 - Increased mobile link and share-control tap targets to at least 44 pixels. [#43](https://github.com/rodneyg/tiktok-ban-site/pull/43)
 
 ## 2025-05-27
