@@ -56,14 +56,14 @@ export default function FAQPage() {
           <section key={question} className="space-y-2">
             <h2 className="text-xl font-semibold">{question}</h2>
             <p>{answer}</p>
-            <p><a href={sourceUrl} className="text-blue-700 underline">{sourceName}</a></p>
+            <p><a href={sourceUrl} className="inline-flex min-h-11 items-center text-blue-700 underline">{sourceName}</a></p>
           </section>
         ))}
 
         <nav className="flex flex-wrap gap-4" aria-label="Navigation">
-          <Link href="/" className="text-blue-600 underline">Back to home</Link>
-          <Link href="/timeline" className="text-blue-600 underline">Timeline</Link>
-          <Link href="/status" className="text-blue-600 underline">Current status</Link>
+          <Link href="/" className="inline-flex min-h-11 items-center text-blue-600 underline">Back to home</Link>
+          <Link href="/timeline" className="inline-flex min-h-11 items-center text-blue-600 underline">Timeline</Link>
+          <Link href="/status" className="inline-flex min-h-11 items-center text-blue-600 underline">Current status</Link>
         </nav>
       </main>
     </>

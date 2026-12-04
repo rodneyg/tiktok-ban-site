@@ -32,15 +32,15 @@ export default function Home() {
           <section aria-label="Why TikTok is available" className="border border-green-200 bg-green-50 p-5 rounded-xl text-center">
             <h2 className="text-xl font-semibold mb-2">What changed</h2>
             <p>{dealSummary}</p>
-            <p className="mt-2"><a href={sources.deal} className="text-blue-700 underline">Read the Associated Press coverage</a></p>
+            <p className="mt-2"><a href={sources.deal} className="inline-flex min-h-11 items-center text-blue-700 underline">Read the Associated Press coverage</a></p>
           </section>
 
           <nav className="flex flex-wrap justify-center gap-4 text-center" aria-label="Main navigation">
-            <Link href="/what-this-means" className="text-blue-600 underline">What This Means</Link>
-            <Link href="/timeline" className="text-blue-600 underline">Timeline</Link>
-            <Link href="/status" className="text-blue-600 underline">Status</Link>
-            <Link href="/faq" className="text-blue-600 underline">FAQ</Link>
-            <Link href="/support" className="text-blue-600 underline">Support</Link>
+            <Link href="/what-this-means" className="inline-flex min-h-11 items-center text-blue-600 underline">What This Means</Link>
+            <Link href="/timeline" className="inline-flex min-h-11 items-center text-blue-600 underline">Timeline</Link>
+            <Link href="/status" className="inline-flex min-h-11 items-center text-blue-600 underline">Status</Link>
+            <Link href="/faq" className="inline-flex min-h-11 items-center text-blue-600 underline">FAQ</Link>
+            <Link href="/support" className="inline-flex min-h-11 items-center text-blue-600 underline">Support</Link>
           </nav>
         </main>
 
@@ -50,7 +50,7 @@ export default function Home() {
             href="https://ko-fi.com/rg2official/?tier=Support%20with%20%243"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-2 inline-block text-white bg-black px-4 py-2 rounded-full font-semibold"
+            className="mt-2 inline-flex min-h-11 items-center text-white bg-black px-4 py-2 rounded-full font-semibold"
           >
             Support with $3
           </a>

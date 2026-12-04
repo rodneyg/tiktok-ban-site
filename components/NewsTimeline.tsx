@@ -141,7 +141,7 @@ export default function NewsTimeline() {
                 href={event.source.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center text-blue-600 hover:text-blue-800 text-sm font-medium"
+                className="inline-flex min-h-11 items-center text-blue-600 hover:text-blue-800 text-sm font-medium"
               >
                 Source: {event.source.name}
                 <svg className="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
