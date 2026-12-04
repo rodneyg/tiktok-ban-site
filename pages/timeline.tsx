@@ -55,16 +55,16 @@ export default function TimelinePage() {
           <p className="text-gray-700 mb-4">
             {statusHeadline} {deadlineStatus}
           </p>
-          <Link href="/status" className="inline-block bg-blue-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-blue-700 transition-colors">
+          <Link href="/status" className="inline-flex min-h-11 items-center bg-blue-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-blue-700 transition-colors">
             Read the current status
           </Link>
         </aside>
 
         <nav className="flex flex-wrap justify-center gap-4 text-center pb-4 border-t pt-6" aria-label="Navigation">
-          <Link href="/" className="text-blue-600 underline">← Back to Home</Link>
-          <Link href="/status" className="text-blue-600 underline">Current Status</Link>
-          <Link href="/faq" className="text-blue-600 underline">FAQ</Link>
-          <Link href="/what-this-means" className="text-blue-600 underline">What This Means</Link>
+          <Link href="/" className="inline-flex min-h-11 items-center text-blue-600 underline">← Back to Home</Link>
+          <Link href="/status" className="inline-flex min-h-11 items-center text-blue-600 underline">Current Status</Link>
+          <Link href="/faq" className="inline-flex min-h-11 items-center text-blue-600 underline">FAQ</Link>
+          <Link href="/what-this-means" className="inline-flex min-h-11 items-center text-blue-600 underline">What This Means</Link>
         </nav>
       </div>
     </>

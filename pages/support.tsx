@@ -24,7 +24,7 @@ export default function SupportPage() {
           Donate $3 on Ko-fi
         </a>
         <nav aria-label="Navigation">
-          <Link href="/" className="text-blue-600 underline">← Back to home</Link>
+          <Link href="/" className="inline-flex min-h-11 items-center text-blue-600 underline">← Back to home</Link>
         </nav>
       </main>
     </>
