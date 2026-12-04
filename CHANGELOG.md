@@ -2,6 +2,10 @@
 
 Dates reflect when each change merged, in UTC.
 
+## 2026-12-04
+
+- Increased mobile link and share-control tap targets to at least 44 pixels. [#43](https://github.com/rodneyg/tiktok-ban-site/pull/43)
+
 ## 2025-05-27
 
 - Added privacy-focused Vercel Web Analytics, enabled only in production. [#4](https://github.com/rodneyg/tiktok-ban-site/pull/4)
